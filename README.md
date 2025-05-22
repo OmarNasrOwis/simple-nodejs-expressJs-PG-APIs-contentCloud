@@ -15,11 +15,10 @@ this is a simple RESTful API for managing books with JWT authentication, built w
 
 **Base URL:** `/api/books`
 
-| Endpoint       | Method | Description                | Required Headers          |
-|----------------|--------|----------------------------|---------------------------|
-| `/contentcloud/books`            | GET    | Get all books              | `Authorization: Bearer <token>` |
-| `/contentcloud/book/:id`         | GET    | Get single book by ID      | `Authorization: Bearer <token>` |
-
+| Endpoint                 | Method | Description           | Required Headers                |
+| ------------------------ | ------ | --------------------- | ------------------------------- |
+| `/contentcloud/books`    | GET    | Get all books         | `Authorization: Bearer <token>` |
+| `/contentcloud/book/:id` | GET    | Get single book by ID | `Authorization: Bearer <token>` |
 
 ## 🚀 Getting Started
 
@@ -32,15 +31,16 @@ this is a simple RESTful API for managing books with JWT authentication, built w
 ### Installation
 
 1. Clone the repository:
-   git clone https://github.com/yourusername/book-api.git
+   git clone the current Repo
    cd yourlocalPath/book-api
 
    npm install
-    # or
-    yarn install
 
+   # or
 
-  Set up environment variables to connect To Database and initiate the secure key:
+   yarn install
+
+Set up environment variables to connect To Database and initiate the secure key:
 
 Create a .env file in the root directory
 
